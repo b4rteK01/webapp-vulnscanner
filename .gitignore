@@ -1,0 +1,29 @@
+#Build artifacts
+*.exe
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+/build/
+/dist/
+
+#Go
+/vendor/
+
+#IDE - JetBrains
+.idea/
+*.iml
+
+#OS
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+#Env and secrets
+.env
+.env.*
+!.env.example
+
+#Logs
+*.log
